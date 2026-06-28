@@ -1,0 +1,847 @@
+body {
+
+  height: 100vh;
+  margin: 0;
+  background-color: #f0f0f0;
+  font-family: "Urbanist", sans-serif;
+
+
+
+}
+/* ...existing code... */
+.Header {
+  background: linear-gradient(90deg, #1e3c72 0%, #3a7bd5 100%);
+  height: 110px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: #fff;
+  padding: 0 48px;
+  box-shadow: 0 8px 32px rgba(30, 60, 114, 0.18);
+  border-radius: 0 0 32px 32px;
+  position: relative;
+  z-index: 10;
+  overflow: hidden;
+  /* Add a subtle border at the bottom for separation */
+  border-bottom: 4px solid #fff3;
+}
+
+.Header::before {
+  content: "";
+  position: absolute;
+  left: -60px;
+  top: -40px;
+  width: 180px;
+  height: 180px;
+  background: radial-gradient(circle, #fff 0%, #fff0 80%);
+  opacity: 0.10;
+  border-radius: 50%;
+  z-index: 1;
+  pointer-events: none;
+  filter: blur(2px);
+}
+.Header::after {
+  content: "";
+  position: absolute;
+  right: -60px;
+  bottom: -60px;
+  width: 140px;
+  height: 140px;
+  background: radial-gradient(circle, #fff 0%, #fff0 80%);
+  opacity: 0.07;
+  border-radius: 50%;
+  z-index: 1;
+  pointer-events: none;
+  filter: blur(2px);
+}
+
+.Header-content {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  position: relative;
+  z-index: 2;
+}
+
+.Header-logo {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-right: 18px;
+  box-shadow: 0 2px 8px rgba(30,60,114,0.12);
+  background: #fff;
+  border: 2px solid #2a5298;
+  transition: transform 0.2s;
+}
+.Header-logo:hover {
+  transform: scale(1.08) rotate(-6deg);
+  box-shadow: 0 4px 16px #3a7bd5aa;
+}
+
+.Header h1 {
+  font-family: 'Urbanist', 'Segoe UI', Arial, sans-serif;
+  font-size: 2.3rem;
+  font-weight: 900;
+  letter-spacing: 2.5px;
+  margin: 0;
+  text-shadow: 0 3px 12px rgba(0,0,0,0.18);
+  line-height: 1.1;
+  background: linear-gradient(90deg, #fff 60%, #e0e0e0 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.Header .Username {
+  font-size: 1.12rem;
+  font-weight: 700;
+  margin-right: 18px;
+  text-shadow: 0 1px 4px rgba(0,0,0,0.13);
+  background: rgba(255,255,255,0.10);
+  padding: 7px 20px;
+  border-radius: 18px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  border: 1.5px solid rgba(255,255,255,0.13);
+  box-shadow: 0 2px 8px rgba(30,60,114,0.08);
+  transition: background 0.2s, box-shadow 0.2s;
+}
+.Header .Username:hover {
+  background: rgba(255,255,255,0.18);
+  box-shadow: 0 4px 16px #3a7bd533;
+}
+
+.Header a.logout-link {
+  color: #ff4d4f;
+  font-size: 2rem;
+}
+
+
+.Header-right {
+display: flex;
+
+}
+  
+
+
+
+
+
+
+
+.MainDiv {
+  margin-top: 390px;
+  position: relative;
+}
+
+.Header h2 {
+  margin-top: 0px;
+  text-transform: capitalize;
+  text-align: center"
+
+}
+
+.card-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  position: absolute;
+  margin-left: 500px;
+}
+#container{
+  margin-left: 919px;
+margin-top: -300px;
+  
+}
+
+
+
+.card.shrink {
+  /* width: 20%; 
+  height: 20%; 
+  transition: all 0.3s ease-in-out; */
+
+  transform: scale(0.8); /* Adjust the scale to your needs */
+  transition: transform 0.3s ease-in-out;
+  padding: 0px;
+  margin-top: 70px;
+}
+
+
+
+.card {
+  width: 200px;
+  height: 200px;
+  background-color: #3498db;
+  position: absolute;
+  padding: 40px;
+  border-radius: 50%;
+  transition: transform 100000000s;
+  display: none;
+  flex-wrap: wrap;
+  overflow: hidden;
+  flex-shrink: 0;
+  /* Prevent cards from shrinking */
+}
+
+.card p {
+  margin: 0;
+  /* Remove default margins */
+  word-wrap: break-word;
+  /* Allow text to wrap */
+  color: white;
+  margin-bottom: 10px;
+  margin-left: -40px
+}
+
+.card:hover {
+  border-width: 6px; /* Full border, not half */
+  border-style: solid;
+  border-color: transparent;
+  border-radius: 50%;
+  background: 
+    linear-gradient(#3498db, #3498db) padding-box, /* inner background */
+    linear-gradient(135deg, blue , red , orange , blue) border-box; /* border gradient */
+  box-shadow: 0 0 24px 4px rgba(138, 43, 226, 0.25), 0 2px 8px rgba(0,0,0,0.12);
+  transition: border 0.3s, box-shadow 0.3s, background 0.3s;
+  animation: rotateBorder 2s linear infinite;
+  background-size: 200% 200%; /* Make gradient large for smooth rotation */
+}
+
+@keyframes rotateBorder {
+  0% {
+    background-position: 0% 50%, 0% 50%;
+  }
+  100% {
+    background-position: 100% 50%, 100% 50%;
+  }
+}
+#card1 {
+  transform: rotate(0deg) translatey(120px);
+}
+
+#card2 {
+  transform: rotate(0deg) translateX(120px);
+}
+
+#card3 {
+  transform: rotate(0deg) translateX(120px);
+}
+
+#card4 {
+  transform: rotate(0deg) translateX(120px);
+}
+
+#card5 {
+  transform: rotate(0deg) translateX(120px);
+}
+
+.card:not(:last-child) {
+  margin-right: 20px;
+  /* Adjust this value for the desired distance between cards */
+}
+
+
+.cardimage img {
+  border-radius: 50%;
+  border: 2px solid white;
+  margin-bottom: 10px;
+  height: 100px;
+  width: 100px;
+  margin-top: -20px;
+}
+
+.cardbody {
+  display: flex;
+  flex-direction: column;
+  align-content: center;
+}
+
+.cardbody h4 {
+  font-family: 'Courier New', Courier, monospace;
+  color: white;
+  width: 100%;
+  font-weight: bold;
+}
+
+.cardbody p {
+  font-family: 'Courier New', Courier, monospace;
+  color: white;
+  width: 100%;
+  margin-top: -10px;
+  margin-bottom: 12px;
+}
+
+.CardButton a {
+
+  background-color: blue;
+  padding: 5px;
+  color: white;
+  font-weight: bold;
+  text-decoration: none;
+  font-size: 25px;
+  margin-top: -20PX;
+
+}
+
+.HiredDiv {
+  display: flex;
+  justify-content: center;
+}
+
+/* Background overlay */
+#confirmationOverlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 80%;
+  background: rgba(0, 0, 0, 0.5);
+  z-index: 999;
+  display: none;
+}
+
+
+
+
+
+/* New CSS */
+.companyFormationtext {
+  color: white;
+  font-size: 20px;
+  text-align: center;
+}
+
+.ERPText {
+  color: white;
+  font-size: 20px;
+  text-align: center;
+}
+
+.Taxtext {
+  color: white;
+  font-size: 20px;
+  text-align: center;
+}
+
+.AdvisoryText {
+  color: white;
+  font-size: 20px;
+  text-align: center;
+}
+
+.QBText {
+  color: white;
+  font-size: 20px;
+  text-align: center;
+}
+
+.ORText {
+  color: white;
+  font-size: 20px;
+  text-align: center;
+}
+
+.EXText {
+  color: white;
+  font-size: 20px;
+  text-align: center;
+}
+
+.PaksitanDiv {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+}
+
+.QBDiv {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+}
+
+.ORDiv {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+}
+
+.EXDiv {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+}
+
+.FADiv {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+}
+
+.TADiv {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+}
+
+.CoDiv {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+}
+
+.DubaiDiv {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+}
+
+.UkDiv {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  align-items: center;
+}
+
+.UsDiv {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+}
+
+/* Parent container of paklink_newcard */
+.container {
+  position: relative; /* Ensure the parent is positioned */
+}
+
+.usalink_newcard{
+  background-color: #3498db;
+  border-radius: 50%;
+  width: 200px;
+  height: 200px;
+  padding: 30px;
+  border: 2px solid blueviolet;
+  z-index: 10;
+  position: absolute; /* Keeps the card in place even when content changes */
+  top: 700px; /* Adjust this value as needed */
+  right: 650px; /* Adjust this value as needed */
+  z-index: 1000; 
+
+}
+.usalink_newcard .close-button{
+  position: absolute;
+  top: 10px; /* Adjust as needed */
+  right: 90px; /* Adjust as needed */
+  background: transparent;
+  border: none;
+  font-size: 25px;
+  cursor: pointer;
+  color: #000; /* Adjust color as needed */
+border-radius: 70%;
+background-color: blueviolet;
+color: white;
+
+
+}
+.businesstax_newcard .close-button{
+  position: absolute;
+  top: 10px; /* Adjust as needed */
+  right: 90px; /* Adjust as needed */
+  background: transparent;
+  border: none;
+  font-size: 25px;
+  cursor: pointer;
+  color: #000; /* Adjust color as needed */
+border-radius: 70%;
+background-color: blueviolet;
+color: white;
+
+
+}
+.businesstax_newcard{
+  background-color: #3498db;
+  border-radius: 50%;
+  width: 200px;
+  height: 200px;
+  padding: 30px;
+  border: 2px solid blueviolet;
+  z-index: 10;
+  position: absolute; /* Keeps the card in place even when content changes */
+  top: 740px; /* Adjust this value as needed */
+  right: 720px; /* Adjust this value as needed */
+  z-index: 1004; 
+}
+/* Pak Link New Card */
+.paklink_newcard {
+  background-color: #3498db;
+  border-radius: 50%;
+  width: 200px;
+  height: 200px;
+  padding: 30px;
+  border: 2px solid blueviolet;
+  z-index: 10;
+  position: absolute; /* Keeps the card in place even when content changes */
+  top: 700px; /* Adjust this value as needed */
+  right: 650px; /* Adjust this value as needed */
+  z-index: 1000; 
+}
+.paklink_newcard .close-button {
+  position: absolute;
+  top: 10px; /* Adjust as needed */
+  right: 90px; /* Adjust as needed */
+  background: transparent;
+  border: none;
+  font-size: 25px;
+  cursor: pointer;
+  color: #000; /* Adjust color as needed */
+border-radius: 70%;
+background-color: blueviolet;
+color: white;
+
+}
+
+.businesstax_newcard h5{
+  margin: 0;
+  font-size: 18px;
+  font-weight: bold;
+}
+.usalink_newcard  h5{
+  margin: 0;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.paklink_newcard h5 {
+  margin: 0;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.businesstax_newcard  .NewDiv ul li {
+  color:white;
+}
+.businesstax_newcard .NewDiv ul li a {
+  margin-left: 20px;
+}
+
+.paklink_newcard .NewDiv {
+  margin-top: 10px;
+}
+
+.paklink_newcard .NewDiv ul li {
+  color:white;
+}
+.paklink_newcard .NewDiv ul li a {
+  margin-left: 20px;
+}
+.close-button:hover{
+  background-color: blue;
+}
+.paklink_newcard:hover {
+  border: 4px solid blueviolet
+} 
+
+.usalink_newcard:hover {
+  border: 4px solid blueviolet
+} 
+
+.businesstax_newcard:hover {
+  border: 4px solid blueviolet
+} 
+
+
+.arrow-icon a{
+  color: blueviolet;
+  font-size: 20px
+}
+
+.unhire-button{
+  text-decoration: underline;
+  margin-left: 20px;
+  color: #3498db;
+  cursor: pointer;
+}
+
+
+.stylish-button {
+  background-color: #3498db; /* Green background */
+  border: none; /* Remove border */
+  color: white; /* White text */
+  padding: 10px 20px; /* Some padding */
+  text-align: center; /* Center the text */
+  text-decoration: none; /* Remove underline */
+  display: inline-block; /* Keep the button inline */
+  font-size: 16px; /* Increase font size */
+  margin: 4px 2px; /* Some margin */
+  cursor: pointer; /* Pointer/hand icon on hover */
+  border-radius: 12px; /* Rounded corners */
+  transition-duration: 0.4s; /* Smooth transition */
+}
+
+.stylish-button:hover {
+  background-color: white; /* White background on hover */
+  color: black; /* Black text on hover */
+  border: 2px solid #3498db; /* Add a green border on hover */
+}
+
+
+
+
+
+.ukink_newcard{
+  background-color: #3498db;
+  border-radius: 50%;
+  width: 200px;
+  height: 200px;
+  padding: 30px;
+  border: 2px solid blueviolet;
+  z-index: 10;
+  position: absolute; /* Keeps the card in place even when content changes */
+  top: 740px; /* Adjust this value as needed */
+  right: 720px; /* Adjust this value as needed */
+  z-index: 1000; 
+
+}
+
+.ukink_newcard .close-button{
+  position: absolute;
+  top: 10px; /* Adjust as needed */
+  right: 90px; /* Adjust as needed */
+  background: transparent;
+  border: none;
+  font-size: 25px;
+  cursor: pointer;
+  color: #000; /* Adjust color as needed */
+border-radius: 70%;
+background-color: blueviolet;
+color: white;
+
+
+}
+
+.uklink_newcard  h5{
+  margin: 0;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.uklink_newcard:hover {
+  border: 4px solid blueviolet
+} 
+.uklink_newcard .NewDiv {
+  margin-top: 10px;
+}
+
+.uklink_newcard .NewDiv ul li {
+  color:white;
+}
+.uklink_newcard .NewDiv ul li a {
+  margin-left: 20px;
+}
+
+
+/* Quick Book Erp*/
+
+
+.QuickBookslink_newcard{
+  background-color: #3498db;
+  border-radius: 50%;
+  width: 200px;
+  height: 200px;
+  padding: 30px;
+  border: 2px solid blueviolet;
+  z-index: 10;
+  position: absolute; /* Keeps the card in place even when content changes */
+  top: 400px; /* Adjust this value as needed */
+  right: 880px; /* Adjust this value as needed */
+  z-index: 1000; 
+
+}
+
+.QuickBookslink_newcard .quickbookclose-button{
+  position: absolute;
+top: 10px; /* Adjust as needed */
+right: 90px; /* Adjust as needed */
+background: transparent;
+border: none;
+font-size: 25px;
+cursor: pointer;
+color: #000; /* Adjust color as needed */
+border-radius: 70%;
+background-color: blueviolet;
+color: white;
+
+
+}
+
+.QuickBookslink_newcard h5{
+  margin: 0;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.QuickBookslink_newcard:hover {
+  border: 4px solid blueviolet
+} 
+.QuickBookslink_newcard .NewDiv {
+  margin-top: 10px;
+}
+
+.QuickBookslink_newcard .NewDiv ul li {
+  color:white;
+}
+.QuickBookslink_newcard .NewDiv ul li a {
+  margin-left: 20px;
+}
+
+
+.card.quickkbooksshrink{
+  transform: scale(0.3); /* Adjust the scale to your needs */
+  transition: transform 0.3s ease-in-out;
+  padding: 0px;
+  margin-left: -450px;
+}
+
+
+
+.popup {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: white;
+  border: 1px solid black;
+  padding: 20px;
+  z-index: 1000;
+}
+
+.popup-content {
+  text-align: center;
+}
+
+.popup-content button {
+  margin: 5px;
+  padding: 10px 15px;
+  border: none;
+  background: #007bff;
+  color: white;
+  cursor: pointer;
+}
+
+.popup-content button:hover {
+  background: #0056b3;
+}
+
+
+.loader-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 10px;
+}
+
+.loader {
+  border: 4px solid #f3f3f3;
+  border-top: 4px solid #3498db;
+  border-radius: 50%;
+  width: 30px;
+  height: 30px;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+#loader-container {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+}
+.loader {
+  border: 5px solid #f3f3f3;
+  border-top: 5px solid #3498db;
+  border-radius: 50%;
+  width: 50px;
+  height: 50px;
+  animation: spin 1s linear infinite;
+}
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+/* General Styling */
+/* General Styling */
+#completedpdf_list ul,
+#pdf_list ul {
+    list-style: none; /* Remove default bullets */
+    padding: 0; /* Remove default padding */
+    margin: 10px 0; /* Add some spacing */
+    display: flex;
+    flex-direction: column; /* Ensure vertical alignment */
+    gap: 10px; /* Space between items */
+}
+
+/* List Item Styling */
+#completedpdf_list li,
+#pdf_list li {
+    background: #f8f9fa; /* Light background */
+    padding: 8px 12px;
+    border-radius: 5px;
+    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.9);
+    transition: transform 0.2s ease-in-out;
+    display: flex;
+    align-items: center;
+    gap: 10px; /* Space between number and text */
+    counter-increment: list-counter; /* Custom counter */
+}
+
+/* Add Numbers Before Each List Item */
+#completedpdf_list li::before,
+#pdf_list li::before {
+    content: counter(list-counter) ". "; /* Auto-increment numbering */
+    font-weight: bold;
+    color: #007bff; /* Blue color for numbers */
+}
+
+/* Hover Effect */
+#completedpdf_list li:hover,
+#pdf_list li:hover {
+    transform: translateY(-3px);
+    background: #e9ecef;
+}
+
+/* Link Styling */
+#completedpdf_list li a,
+#pdf_list li a {
+    text-decoration: none;
+    color: #007bff;
+    font-weight: 600;
+    transition: color 0.2s ease-in-out;
+}
+
+#completedpdf_list li a:hover,
+#pdf_list li a:hover {
+    color: #0056b3;
+    text-decoration: underline;
+}
+
+/* Reset the Counter */
+#completedpdf_list ul,
+#pdf_list ul {
+    counter-reset: list-counter;
+}
+
+

@@ -1,0 +1,171 @@
+.USA-NewDiv{
+margin-top: 30px;
+
+}
+
+
+
+
+.usa-service-item{
+display: flex;
+    align-items: center;
+    margin: 5px 0;
+    padding: 10px;
+    border: 4px solid #3498db;
+    border-radius: 4px;
+    width: 350px;
+    gap: 10px;
+
+}
+
+
+
+
+.service-item a {
+  color: #3498db; /* Optional: Red color for cancel link */
+  text-decoration: underline; /* Optional: Remove underline from link */
+  font-weight: bold;
+  margin-right: 0px;
+}
+
+
+
+
+/* USA SERVICES */
+
+
+.service-checkbox {
+  margin-right: 10px; /* Space between checkbox and service name */
+}
+
+.service-name {
+  flex-grow: 1; /* Allow the service name to take up remaining space */
+}
+
+.uklink_newcard{
+  background-color: #3498db;
+  border-radius: 50%;
+  width: 200px;
+  height: 200px;
+  padding: 30px;
+  border: 2px solid blueviolet;
+  z-index: 10;
+  position: absolute; /* Keeps the card in place even when content changes */
+  top: 700px; /* Adjust this value as needed */
+  right: 650px; /* Adjust this value as needed */
+  z-index: 1000; 
+
+}
+
+.uklink_newcard .close-button{
+  position: absolute;
+  top: 10px; /* Adjust as needed */
+  right: 90px; /* Adjust as needed */
+  background: transparent;
+  border: none;
+  font-size: 25px;
+  cursor: pointer;
+  color: #000; /* Adjust color as needed */
+border-radius: 70%;
+background-color: blueviolet;
+color: white;
+
+
+}
+
+.uklink_newcard  h5{
+  margin: 0;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.uklink_newcard:hover {
+  border: 4px solid blueviolet
+} 
+
+
+/* New Css Uklink NewCard */
+.UkDIV {
+  display: flex;
+  align-items: center;
+  gap:20px;
+  margin-top: -10px;
+}
+.UkDIV p{
+  color: white;
+}
+.UkDIV a{
+  margin-left: 15px;
+}
+.CorporateDIV{
+  display: flex;
+  align-items: center;
+  gap:20px;
+  margin-top: -25px;
+  margin-left: -5px;
+}
+.CorporateDIV p{
+  color: white;
+}
+
+.ValueDIV{
+  display: flex;
+  align-items: center;
+  gap:20px;
+  margin-top: -25px;
+  margin-left: -5px;
+}
+
+.ValueDIV p{
+  color:white;
+}
+
+.ValueDIV a{
+  margin-left: -15px;
+}
+
+/* Excell Erp */
+.ExcellNewDiv{
+  margin-top: -10px;
+}
+.excellDIV{
+  display: flex;
+  align-items: center;
+  gap:20px;
+  justify-content: center;
+}
+.excellDIV p{
+  color: white;
+  margin-left: 20px;
+}
+.excellDIV_daily {
+  margin-top:-20px;
+  display: flex;
+  align-items: center;
+  margin-left: 10px;
+  margin-top: -20px;
+
+}
+
+.excellDIV_daily p{
+  color: white;
+  font-size: 15px;
+  width: 80%;
+  
+}
+.excellDIV_daily a{
+margin-left: 40px;
+}
+.excellDIV  a{
+  margin-left: 60px;
+}
+
+.AutomationDIV {
+  display: flex;
+  align-items: center;
+  margin-top: -20px;
+  margin-left: 10px;
+}
+.AutomationDIV p{
+  color:white
+}

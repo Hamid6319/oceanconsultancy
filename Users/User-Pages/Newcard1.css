@@ -1,0 +1,280 @@
+
+/* Quick Book Erp*/
+.oracle_newcard{
+        background-color: #3498db;
+        border-radius: 50%;
+        width: 200px;
+        height: 200px;
+        padding: 30px;
+        border: 2px solid blueviolet;
+        z-index: 10;
+        position: absolute; /* Keeps the card in place even when content changes */
+        top: 400px; /* Adjust this value as needed */
+        right: 880px; /* Adjust this value as needed */
+        z-index: 1000; 
+      
+      }
+      
+      .oracle_newcard .oracleclose-button{
+        position: absolute;
+        top: 10px; /* Adjust as needed */
+        right: 90px; /* Adjust as needed */
+        background: transparent;
+        border: none;
+        font-size: 25px;
+        cursor: pointer;
+        color: #000; /* Adjust color as needed */
+      border-radius: 70%;
+      background-color: blueviolet;
+      color: white;
+      
+      
+      }
+      
+      .oracle_newcard h5{
+        margin: 0;
+        font-size: 18px;
+        font-weight: bold;
+      }
+      
+      .oracle_newcard:hover {
+        border: 4px solid blueviolet
+      } 
+      .oracle_newcard .NewDiv {
+        margin-top: 10px;
+      }
+      
+      .QuickBookslink_newcard .NewDiv ul li {
+        color:white;
+      }
+      .oracle_newcard .NewDiv ul li a {
+        margin-left: 20px;
+      }
+      
+      
+      .card.oracleshrink{
+        transform: scale(0.3); /* Adjust the scale to your needs */
+        transition: transform 0.3s ease-in-out;
+        padding: 0px;
+        margin-left: -450px;
+      }
+
+
+
+
+
+
+
+
+
+
+
+.NTN-DIV{
+display: flex;    
+align-items: center;
+justify-content: center;  
+gap: 20px; 
+margin-top: -30px;
+                                         
+}
+.NTN-DIV p{
+ color: white;
+ font-size: 15px; 
+}
+
+.DIV{
+display: flex;    
+align-items: center;
+justify-content: center;  
+gap: 20px; 
+margin: -20px;                                                
+}
+.DIV p{
+     color: white;  
+     font-size: 15px;                                            
+}
+
+.Individual_Div{
+        display: flex;    
+align-items: center;
+justify-content: center;  
+margin-top: -20px;     
+                                     
+}
+.Individual_Div p {
+color: white;
+margin-left: 15px;
+}
+
+
+
+/* Quick Book Erp*/
+.excell_newcard{
+  background-color: #3498db;
+  border-radius: 50%;
+  width: 200px;
+  height: 200px;
+  padding: 30px;
+  border: 2px solid blueviolet;
+  z-index: 10;
+  position: absolute; /* Keeps the card in place even when content changes */
+  top: 400px; /* Adjust this value as needed */
+  right: 880px; /* Adjust this value as needed */
+  z-index: 1000; 
+
+}
+
+.excell_newcard .excellclose-button{
+  position: absolute;
+  top: 10px; /* Adjust as needed */
+  right: 90px; /* Adjust as needed */
+  background: transparent;
+  border: none;
+  font-size: 25px;
+  cursor: pointer;
+  color: #000; /* Adjust color as needed */
+border-radius: 70%;
+background-color: blueviolet;
+color: white;
+
+
+}
+
+.excell_newcard h5{
+  margin: 0;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.excell_newcard:hover {
+  border: 4px solid blueviolet
+} 
+.excell_newcard .NewDiv {
+  margin-top: 10px;
+}
+
+.excell_newcard .NewDiv ul li {
+  color:white;
+}
+.excell_newcard .NewDiv ul li a {
+  margin-left: 20px;
+}
+
+
+.card.excellshrink{
+  transform: scale(0.3); /* Adjust the scale to your needs */
+  transition: transform 0.3s ease-in-out;
+  padding: 0px;
+  margin-left: -450px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* Advisory Book Erp*/
+.advisroy_newcard{
+  background-color: #3498db;
+  border-radius: 50%;
+  width: 200px;
+  height: 200px;
+  padding: 30px;
+  border: 2px solid blueviolet;
+  z-index: 10;
+  position: absolute; /* Keeps the card in place even when content changes */
+  top: 620px; /* Adjust this value as needed */
+  right: 880px; /* Adjust this value as needed */
+  z-index: 1000; 
+
+}
+
+.advisroy_newcard .advisoryclose-button{
+  position: absolute;
+  top: 10px; /* Adjust as needed */
+  right: 90px; /* Adjust as needed */
+  background: transparent;
+  border: none;
+  font-size: 25px;
+  cursor: pointer;
+  color: #000; /* Adjust color as needed */
+border-radius: 70%;
+background-color: blueviolet;
+color: white;
+
+
+}
+
+.advisory_newcard h5{
+  margin: 0;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.advisory_newcard:hover {
+  border: 4px solid blueviolet
+} 
+.advisory_newcard .NewDiv {
+  margin-top: 10px;
+}
+
+.excell_newcard .NewDiv ul li {
+  color:white;
+}
+.advisory_newcard .NewDiv ul li a {
+  margin-left: 20px;
+}
+
+
+.card.advisoryshrink{
+  transform: scale(0.3); /* Adjust the scale to your needs */
+  transition: transform 0.3s ease-in-out;
+padding: 10px;
+  margin-left: -230px;
+}
+.card.advisoryshrink p{
+  margin-top: -5px;
+}

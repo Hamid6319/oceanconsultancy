@@ -1,0 +1,26 @@
+       /* Add some styling for the footer */
+       footer {
+        background-color: #333;
+        color: white;
+        padding: 20px;
+        text-align: center;
+    }
+
+    /* Style for footer links */
+    footer a {
+        color: white;
+        text-decoration: none;
+        margin: 0 10px;
+    }
+
+    /* Style for social media icons */
+    footer .social-icons {
+        margin-top: 10px;
+    }
+
+    footer .social-icons a {
+        color: white;
+        text-decoration: none;
+        font-size: 20px;
+        margin: 0 10px;
+    }

@@ -1,0 +1,39 @@
+
+
+body {
+    font-family: Arial, sans-serif;
+
+  }
+
+  .MainHeader{
+    display: flex;
+    justify-content: center;
+    gap:50px;
+    align-items: center;
+    height: auto;
+    margin-top: 40px;
+  }
+
+
+ 
+  
+.slideshow-container {
+    position: relative;
+}
+  
+  .slide {
+    display: block;
+
+  }
+
+  .fade {
+    animation-name: fade;
+    animation-duration: 1.5s;
+    border-radius: 2px ;
+  }
+@keyframes fade {
+    from {opacity: .4} 
+    to {opacity: 1}
+  }
+
+  

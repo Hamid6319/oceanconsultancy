@@ -1,0 +1,193 @@
+  body {
+            font-family: Arial, sans-serif;
+            color: #333;
+            margin: 0;
+        }
+
+
+        div.user-info {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+            margin: 20px auto;
+            padding: 20px;
+            max-width: 600px;
+            border: 1px solid #ddd;
+            border-radius: 10px;
+            background-color: #f9f9f9;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            font-family: Arial, sans-serif;
+        }
+        
+        div.user-info h1 {
+            font-size: 18px;
+            color: #333;
+            margin: 10px 0 5px;
+        }
+        
+        div.user-info span {
+            font-size: 16px;
+            color: #555;
+            margin-bottom: 10px;
+        }
+    
+
+
+
+        h1 {
+            text-align: center;
+            color: #4CAF50;
+        }
+        .user-details, .upload-form, .pdf-list {
+            max-width: 600px;
+           
+      
+            padding: 20px;
+            border-radius: 8px;
+
+        }
+        .user-details p, .pdf-list p {
+            font-size: 18px;
+            line-height: 1.6;
+            margin: 10px 0;
+        }
+        .user-details p span, .pdf-list p span {
+            font-weight: bold;
+            color: #333;
+        }
+   
+
+  .user-details table {
+        width: 220%;
+        border-collapse: collapse;
+    }
+    .user-details th, .user-details td {
+        padding: 10px;
+        border: 1px solid #ddd;
+        text-align: left;
+    }
+    .user-details th {
+        background-color: #4CAF50;
+        color: white;
+        width: auto;
+    }
+    .user-details tr:nth-child(even) {
+        background-color: #f2f2f2;
+    }
+
+   
+    #pdf-notification-container {
+        position: fixed;
+        top: 20px;
+        right: 20px;
+        z-index: 1000;
+    }
+    
+    .pdf-notification-popup {
+        display: none; /* Default hidden */
+        background: white;
+        border: 1px solid #ccc;
+        padding: 20px;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+        border-radius: 8px;
+    }
+    
+    .pdf-popup-content {
+        text-align: center;
+    }
+    
+    .pdf-popup-content p {
+        margin-bottom: 20px;
+        font-size: 16px;
+    }
+    
+    .pdf-popup-content button {
+        margin: 5px;
+        padding: 10px 20px;
+        border: none;
+        border-radius: 4px;
+        cursor: pointer;
+    }
+    
+    .accept-btn {
+        background-color: #4CAF50;
+        color: white;
+    }
+    
+    .decline-btn {
+        background-color: #f44336;
+        color: white;
+    }
+    
+
+    .popup {
+        position: fixed;
+        top: 20%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        background: white;
+        padding: 20px;
+        box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
+        z-index: 1000;
+    }
+    .popup button {
+        margin: 5px;
+        padding: 10px;
+    }
+    
+
+    .completebtn{
+        text-decoration: none;
+        background-color: blue;
+        color: white;
+        padding: 9px;
+     
+       
+    }
+    
+    .pdf-list {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 5px;
+        max-height: 100px; /* optional: limit height */
+        overflow-y: auto;   /* scroll if too many items */
+      }
+      
+      .pdf-list a {
+        background-color: #007bff;
+        color: white;
+        padding: 4px 6px;
+        font-size: 11px;
+        border-radius: 3px;
+        text-decoration: none;
+        white-space: nowrap;
+      }
+      
+
+
+      /* Completed Pdf */
+      .completed-pdf {
+        margin-bottom: 5px;
+    }
+    #pagination-controls {
+        margin-top: 10px;
+    }
+    #pagination-controls button {
+        margin: 0 5px;
+        padding: 3px 8px;
+    }
+    .completed-pdf-pagination {
+        
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-start;
+    }
+    
+    .completed-pdf a {
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        display: inline-block;
+        max-width: 400px; /* Adjust to prevent overflow */
+    }
+    

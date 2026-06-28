@@ -1,0 +1,323 @@
+.WhatsappDiv{
+ display: flex;
+ align-items: center;
+ justify-content: center;
+ gap:20px                                                 
+}
+
+
+#CompletedServices{
+  position: fixed;
+  width: 100%; height: 100%; background: rgba(0, 0, 0, 0.5); z-index: 1003;
+  top: 0;
+}
+#NewPopup{
+  position: fixed;
+  width: 100%; height: 100%; background: rgba(0, 0, 0, 0.5); z-index: 1003;
+  top: 0;
+}
+#ConfirmationPDF{
+  position: fixed;
+  width: 100%; height: 100%; background: rgba(0, 0, 0, 0.5); z-index: 1003;
+  top: 0;
+}
+#confirmationPopup {
+  position: fixed;
+  width: 100%; height: 100%; background: rgba(0, 0, 0, 0.5); z-index: 1003;
+  top: 0;
+}
+
+#All_Pdf_Popup{
+  position: fixed;
+  width: 100%; height: 100%; background: rgba(0, 0, 0, 0.5); z-index: 1003;
+  top: 0;
+}
+
+#All_Pdf_Popup .All_pdf_popup_content ul {
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+}
+
+.All_pdf_popup_content ul {
+  list-style-type: none; /* Removes default list bullets */
+  padding: 0; /* Removes default padding */
+  margin: 0; /* Removes default margin */
+}
+
+.All_pdf_popup_content ul {
+  list-style-type: none; /* Removes default list bullets */
+  padding: 0; /* Removes default padding */
+  margin: 0; /* Removes default margin */
+}
+
+.All_pdf_popup_content li {
+  margin-bottom: 5px; /* Adds spacing between list items */
+  display: block; /* Ensures each list item is on a new line */
+}
+.CompletedServices_content{
+  padding: 6px;
+  border-radius: 8px;
+  text-align: center;
+  width: 582px;
+  height: auto;
+  top:50px;
+  left:50px;
+  transform: translate(10%, 0%);
+  background: #fff; padding: 20px; margin: 100px auto; text-align: center;
+  border: 5px solid #007BFF;
+}
+.ConfirmationPDF-content{
+  padding: 6px;
+  border-radius: 8px;
+  text-align: center;
+  width: 582px;
+  height: auto;
+  top:50px;
+  left:50px;
+  transform: translate(10%, 0%);
+  background: #fff; padding: 20px; margin: 100px auto; text-align: center;
+  border: 5px solid #007BFF;
+}
+.All_pdf_popup_content{
+  padding: 6px;
+  border-radius: 8px;
+  text-align: center;
+  width: 582px;
+  height: auto;
+  top:50px;
+  left:50px;
+  transform: translate(10%, 0%);
+  background: #fff; padding: 20px; margin: 100px auto; text-align: center;
+  border: 5px solid #007BFF;
+}
+.New-popup-content{
+  padding: 6px;
+  border-radius: 8px;
+  text-align: center;
+  width: 400px;
+  top:50px;
+  left:50px;
+  transform: translate(10%, 15%);
+  background: #fff; padding: 20px; margin: 100px auto; text-align: center;
+  border: 5px solid #007BFF;
+}
+.popup-content {
+  padding: 6px;
+  border-radius: 8px;
+  text-align: center;
+  width: 381px;
+  top:50px;
+  left:50px;
+  transform: translate(10%, 65%);
+  background: #fff; padding: 20px; width: 300px; margin: 100px auto; text-align: center;
+  border: 5px solid #007BFF;
+}
+.popup-content p{
+font-size: 25px;
+}
+
+.popup-button {
+  margin: 10px;
+  padding: 10px 20px;
+  background-color: #007BFF;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.popup-button:hover {
+  background-color: #0056b3;
+}
+
+#EmailPopup {
+  position: fixed;
+  width: 100%; height: 100%; background: rgba(0, 0, 0, 0.5); z-index: 1003;
+  top: 0;
+}
+
+.email-popup-content{
+  /* padding: 6px;
+  border-radius: 8px;
+  text-align: center;
+  width: 381px;
+  top:50px;
+  left:50px;
+  transform: translate(10%, 65%);
+  background: #fff; padding: 20px; width: 300px; margin: 100px auto; text-align: center;
+  border: 5px solid #007BFF; */
+
+  background: #fff;
+  top:50px;
+  left:50px;
+  transform: translate(130%, 10%);
+  width: 400px;
+  overflow-y: auto; 
+  height:400px;
+  padding-top: 50px;
+  padding-bottom: 50px;
+  text-align: center;
+}
+ /* Form Labels */
+ label {
+  display: block;
+  font-weight: bold;
+  color: #333;
+}
+.form{
+  margin-top: -20px;
+}
+
+.form input{
+ padding: 8px;  
+margin-bottom: 0px;
+ background: transparent;
+ outline: none;
+ border: 3px solid #007BFF;
+ width: 300px;
+ border-radius: 20px;
+}
+.form textarea {
+  background: transparent;
+  outline: none;
+  border: 3px solid #007BFF;
+  width: 300px;
+  border-radius: 20px;
+  padding: 10px;
+}
+
+/* Submit Button */
+.Formbutton {
+  background-color: #3498db;
+  border: none;
+  color: white;
+  padding: 10px 20px;
+  padding-left: 50px;
+  padding-right: 50px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 16px;
+  margin: 4px 2px;
+  cursor: pointer;
+  border-radius: 12px;
+  transition-duration: 0.4s;
+  margin-top: -20px;
+}
+
+.Formbutton:hover {
+  background-color: white;
+  color: #3498db;
+  font-weight: bold;
+  border: 2px solid #3498db;
+}
+.FormTitle{
+  text-align: center;
+  font-weight: bold;
+}
+
+
+body.popup-open {
+  overflow: hidden; /* Prevent background scrolling */
+}
+
+#pdf-popup {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.7);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.popup-content {
+  background: white;
+  padding: 20px;
+  border-radius: 5px;
+  width: 300px;
+  text-align: center;
+}
+
+.pdfdisplay{
+  width: 100%;
+}
+.popup {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  padding: 20px;
+  background: white;
+  border: 1px solid #ccc;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  z-index: 1000;
+  text-align: center;
+}
+.popup button {
+  margin: 5px;
+  padding: 10px;
+  background: #007bff;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+.popup button:hover {
+  background: #0056b3;
+}
+
+
+.AllPDFClose{
+  position: absolute;
+  top: 5px;
+  right: 10px;
+  font-size: 40px;
+  font-weight: bold;
+  color: #333;
+  cursor: pointer;
+}
+.AllPDFClose:hover{
+  color: #007BFF;
+}
+
+.CompletedServicesClosedButton{
+  position: absolute;
+  top: 5px;
+  right: 10px;
+  font-size: 40px;
+  font-weight: bold;
+  color: #333;
+  cursor: pointer;
+}
+.CompletedServicesClosedButton:hover{
+  color: #007BFF;
+}
+
+
+
+    .pdf-popup-content {
+        background: #fff; 
+        padding: 20px; 
+        width: 300px; 
+        margin: 100px auto; 
+        text-align: center;
+        border-radius: 8px;
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    }
+    .pdf-popup-content button {
+        margin-top: 10px;
+        padding: 8px 16px;
+        cursor: pointer;
+        border: none;
+        background-color: #007bff;
+        color: #fff;
+        border-radius: 4px;
+        font-size: 16px;
+    }
+    .pdf-popup-content button:hover {
+        background-color: #0056b3;
+    }
+
